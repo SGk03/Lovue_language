@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ganesh Kumar ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000, #3b0a0a);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3em;
+    letter-spacing: 2px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+h2 {
+    font-weight: normal;
+    margin-top: -10px;
+    color: #ff4b5c;
+    animation: fadeIn 4s ease-in-out;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 40px;
+    background: crimson;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1e38;
+    transform: scale(1.1);
+}
+
+.love-letter {
+    display: none;
+    padding: 50px 20px;
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.3em;
+    line-height: 1.8;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Happy Valentine’s Day, Ganesh Kumar ❤️</h1>
+    <h2>8 Beautiful Months With You</h2>
+    <button onclick="showLetter()">Click Here, My Love 🌹</button>
+</div>
+
+<div class="love-letter" id="letter">
+    <p>
+    Ganesh Kumar,  
+
+    These past 8 months with you have been the most magical chapter of my life.  
+    You walked into my world and turned ordinary days into unforgettable memories.  
+
+    Your smile feels like home.  
+    Your voice feels like comfort.  
+    Your love feels like destiny.  
+
+    I never knew love could feel this deep, this intense, this beautiful…  
+    until you.  
+
+    No matter where life takes us,  
+    I promise to stand by you, believe in you, and love you endlessly.  
+
+    You are not just my boyfriend.  
+    You are my heart. ❤️  
+
+    Forever yours,  
+    Kaviya 💌
+    </p>
+</div>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/l_At-vg94yE?autoplay=1&loop=1&playlist=l_At-vg94yE"
+frameborder="0" allow="autoplay"></iframe>
+
+<script>
+function showLetter() {
+    document.getElementById("letter").style.display = "block";
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+}
+
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 10 + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
